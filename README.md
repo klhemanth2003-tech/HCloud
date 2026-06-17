@@ -142,4 +142,4 @@ Supports:
 
 ---
 
-Made with ❤️ as a Final Year Project | HCloud © 2025
+MCA | HCloud © 2025

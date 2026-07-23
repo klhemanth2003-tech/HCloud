@@ -142,4 +142,4 @@ Supports:
 
 ---
 
-MCA | HCloud © 2025
+MCA | HCloud © 2026
